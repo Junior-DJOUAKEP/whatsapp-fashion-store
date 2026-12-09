@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /espace-pro/
+Disallow: /panier.php
+Disallow: /commander.php
+Disallow: /favoris.php
+Disallow: /recherche.php
+# Ajoutez la ligne suivante avec votre domaine une fois le site en ligne :
+# Sitemap: https://votre-domaine.com/sitemap.php
